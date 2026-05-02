@@ -30,6 +30,9 @@ A modern Event Booking Web Application built using React and Tailwind CSS. Users
 src/ ├── components/ │   ├── Navbar.jsx │   ├── Footer.jsx │   ├── Hero.jsx │   ├── SearchBar.jsx │   └── EventCard.jsx │ ├── pages/ │   ├── Home.jsx │   ├── Events.jsx │   ├── EventDetails.jsx │   ├── Booking.jsx │   ├── Login.jsx │   └── Contact.jsx │ ├── data/ │   └── events.js │ ├── App.jsx ├── main.jsx └── index.css
 
 ---------------------------------------------------------------
+Live Demo Link
+https://usha-event-booking-website.netlify.app/
+---------------------------------------------------------------
 
 ## ⚙️ Installation & Setup
 
